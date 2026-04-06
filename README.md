@@ -3,7 +3,7 @@ BigTests
 
 Big test problems for Circuitscape.
 
-## Julia (Circuitscape.jl)
+## Circuitscape.jl 5.x (Julia)
 
 Install dependencies:
 ```
@@ -34,7 +34,7 @@ Each test directory contains two `.ini` files:
 - `*-20points.ini` — 20 focal points (default, more pair solves)
 - `*-1solve.ini` — 2 focal points (single pair solve, quick benchmarking)
 
-## Python (Circuitscape 4.0)
+## Circuitscape 4.0 (Python)
 
 **Note:** The Python-based tests require the legacy [Circuitscape 4.0](https://github.com/Circuitscape/Circuitscape) Python package.
 
